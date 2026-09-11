@@ -8,7 +8,7 @@ categories: [reflections]
 related_posts: false
 ---
 
-A review of Siddhartha Mukherjee's *The Gene: An Intimate History*
+A review of Siddhartha Mukherjee's _The Gene: An Intimate History_
 
 ---
 
