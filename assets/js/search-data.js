@@ -38,7 +38,7 @@ ninja.data = [{
         
           title: "Digest on Embedded Power: Chinese Government and Economic Development",
         
-        description: "A digest on Embedded Power by Lan Xiaohuan, examining the unique characteristics of the Chinese economy",
+        description: "A digest of Lan Xiaohuan&#39;s Embedded Power, examining the unique characteristics of the Chinese economy",
         section: "Posts",
         handler: () => {
           
@@ -49,7 +49,7 @@ ninja.data = [{
         
           title: "A Random Walk in the Jungle of the Gene",
         
-        description: "A review on The Gene&amp;#58; An Intimate History by Siddhartha Mukherjee",
+        description: "A review of Siddhartha Mukherjee&#39;s The Gene: An Intimate History",
         section: "Posts",
         handler: () => {
           
