@@ -8,7 +8,7 @@ categories: [reflections]
 related_posts: false
 ---
 
-A digest of Lan Xiaohuan's *Embedded Power*
+A digest of Lan Xiaohuan's _Embedded Power_
 
 ---
 
