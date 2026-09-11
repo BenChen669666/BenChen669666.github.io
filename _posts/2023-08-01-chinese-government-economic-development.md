@@ -2,13 +2,13 @@
 layout: post
 title: "Digest on Embedded Power: Chinese Government and Economic Development"
 date: 2023-08-01
-description: A digest on Embedded Power by Lan Xiaohuan, examining the unique characteristics of the Chinese economy
+description: A digest of Lan Xiaohuan's Embedded Power, examining the unique characteristics of the Chinese economy
 tags: [economics]
 categories: [reflections]
 related_posts: false
 ---
 
-_A digest on_ Embedded Power _by Lan Xiaohuan_
+A digest of Lan Xiaohuan's *Embedded Power*
 
 ---
 

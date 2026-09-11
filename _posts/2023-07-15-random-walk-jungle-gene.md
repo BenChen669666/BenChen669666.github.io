@@ -2,13 +2,13 @@
 layout: post
 title: "A Random Walk in the Jungle of the Gene"
 date: 2023-07-15
-description: A review on The Gene&#58; An Intimate History by Siddhartha Mukherjee
+description: "A review of Siddhartha Mukherjee's The Gene: An Intimate History"
 tags: [biology]
 categories: [reflections]
 related_posts: false
 ---
 
-_A Review on_ The Gene: An Intimate History _by Siddhartha Mukherjee_
+A review of Siddhartha Mukherjee's *The Gene: An Intimate History*
 
 ---
 
