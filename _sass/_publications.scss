@@ -71,6 +71,29 @@
         font-weight: bolder;
       }
 
+      .laurel-honor {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.24em;
+        margin-top: 0.15rem;
+        color: var(--global-text-color);
+        font-weight: 300;
+        line-height: 1.15;
+        white-space: nowrap;
+
+        .laurel-branch {
+          display: block;
+          width: 0.573em;
+          height: 1.09em;
+          flex: none;
+          color: var(--global-theme-color);
+        }
+
+        .laurel-branch--mirrored {
+          transform: scaleX(-1);
+        }
+      }
+
       .author {
         a {
           border-bottom: 1px dashed var(--global-theme-color);

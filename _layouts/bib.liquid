@@ -177,6 +177,13 @@
     <div class="periodical">
       {{ entry.note | strip }}
     </div>
+    {% if entry.wreath %}
+      <div class="laurel-honor">
+        {% include laurel_branch.liquid %}
+        <span>{{ entry.wreath }}</span>
+        {% include laurel_branch.liquid mirrored=true %}
+      </div>
+    {% endif %}
 
     <!-- Links/Buttons -->
     <div class="links">
